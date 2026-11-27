@@ -20,4 +20,4 @@ Computer Engineering student at İskenderun Technical University. I build **back
 
 Go · Python · C · Linux · Docker · PostgreSQL · Redis · Git · GitHub Actions · Neovim
 
-📫 [ayzabar.com](https://ayzabar.com) · [LinkedIn](https://www.linkedin.com/in/bahri-ayzabar-9511b3303/)
+📫 [ayzabar.com](https://ayzabar.com) · [LinkedIn](https://www.linkedin.com/in/ayzabar/)
