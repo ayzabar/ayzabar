@@ -2,7 +2,7 @@
 
 Computer Engineering student at İskenderun Technical University. I build **backend systems in Go** and work on **security for LLM agents**.
 
-- 🔬 **Research.** My senior design project evaluates prompt-injection defenses for [MCP](https://modelcontextprotocol.io)-based LLM agents. It reproduces a published defense, then tests it independently with pre-registered, one-shot evaluation and adaptive attacks. The repo stays private until publication.
+- 🔬 **Research.** My senior design project evaluates prompt-injection defenses for [MCP](https://modelcontextprotocol.io)-based LLM agents. It reproduces a published defense from its released decision records and benchmarks detectors against it under a pre-registered, one-shot evaluation. The repo is private for now.
 - 🎾 **Building.** [SetPoint](https://github.com/ayzabar/set-point) is court booking for tennis clubs. I'm a licensed tennis umpire, and I saw the double-booking problem first-hand.
 - 🏆 **1st place**, TUA Astro Hackathon (Turkish Space Agency), 2026.
 - 🌍 English C1 · German B1 · Turkish native.
