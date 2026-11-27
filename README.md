@@ -1,24 +1,23 @@
-### Hi there, I'm Bahri "Ayzabar" 👋
+### Hi, I'm Bahri 👋
 
-I'm a **Computer Engineering Student** passionate about **System Programming and Backend Architecture**.
+Computer Engineering student at İskenderun Technical University. I build **backend systems in Go** and work on **security for LLM agents**.
 
-My journey started with building user interfaces, but my curiosity about "how things work under the hood" led me deeper into the stack. Now, I focus on building reliable, efficient backend systems using **Go** and **Linux**.
+- 🔬 **Research.** My senior design project evaluates prompt-injection defenses for [MCP](https://modelcontextprotocol.io)-based LLM agents. It reproduces a published defense, then tests it independently with pre-registered, one-shot evaluation and adaptive attacks. The repo stays private until publication.
+- 🎾 **Building.** [SetPoint](https://github.com/ayzabar/set-point) is court booking for tennis clubs. I'm a licensed tennis umpire, and I saw the double-booking problem first-hand.
+- 🏆 **1st place**, TUA Astro Hackathon (Turkish Space Agency), 2026.
+- 🌍 English C1 · German B1 · Turkish native.
 
----
+#### Selected work
 
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/bahri-ayzabar-9511b3303/) and [Personal Website](https://ayzabar.com/)
+| Project | What it is | Stack |
+|---|---|---|
+| [**set-point**](https://github.com/ayzabar/set-point) | Booking SaaS with Redis slot holds, a Postgres partial unique index as the final double-booking guard, and idempotent Stripe webhooks | Go · PostgreSQL · Redis · Stripe · React |
+| [**mars-rover-edge**](https://github.com/ayzabar/mars-rover-edge) | 10 Hz rover telemetry over MQTT, ensemble anomaly detection, and a mission-control dashboard with simulated Mars–Earth delay. Built in 24 h, 1st place | Go · MQTT · Python · Docker |
+| [**config-pilot**](https://github.com/ayzabar/config-pilot) | Natural-language config edits using a local LLM, constrained to minimal `{path, value}` patches instead of full rewrites | Python · Ollama · Docker |
+| [**minifetch**](https://github.com/ayzabar/minifetch) | Small cross-platform system info tool | Go |
 
----
+#### Tools I use
 
-### 🛠️ Tech Stack
+Go · Python · C · Linux · Docker · PostgreSQL · Redis · Git · GitHub Actions · Neovim
 
-**Core & Systems** (The stuff I actually want to work with)
-![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat&logo=go&logoColor=white)
-![C](https://img.shields.io/badge/-C-A8B9CC?style=flat&logo=c&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
-**Other Languages & Tools**
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+📫 [ayzabar.com](https://ayzabar.com) · [LinkedIn](https://www.linkedin.com/in/bahri-ayzabar-9511b3303/)
