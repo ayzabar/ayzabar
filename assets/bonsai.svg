@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="430" viewBox="0 0 640 430" role="img" aria-label="A bonsai tree growing in a terminal, next to the text ayzabar.com">
+<style>
+text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;white-space:pre}
+.l{opacity:0;animation:s .01s linear forwards}
+.w{fill:#c9d1d9}.g{fill:#8fbf8f}.p{fill:#7d8590}.wd{fill:#a58a6f}
+.f1{fill:#d9a3b5}.f2{fill:#b97f95}.f3{fill:#ecc6d2}
+.fall{opacity:0;animation:f 13s linear infinite}
+@keyframes s{to{opacity:1}}
+@keyframes f{0%{opacity:0;transform:none}4%{opacity:.9}25%{transform:translate(var(--s),calc(var(--d)*.5))}46%{opacity:.7}50%,100%{opacity:0;transform:translate(0,var(--d))}}
+@media (prefers-reduced-motion:reduce){.l{opacity:1;animation:none}.fall{animation:none}}
+</style>
+<rect x=".5" y=".5" width="639" height="429" rx="8" fill="#0d1117" stroke="#30363d"/>
+<circle cx="22" cy="21" r="5" fill="#3d444d"/><circle cx="40" cy="21" r="5" fill="#3d444d"/><circle cx="58" cy="21" r="5" fill="#3d444d"/>
+<path d="M0 41.5H640" stroke="#21262d"/>
+<text class="g" x="24" y="66">~ $</text>
+<text class="l w" x="57.7" y="66" style="animation-delay:0.60s">c</text>
+<text class="l w" x="66.2" y="66" style="animation-delay:0.66s">b</text>
+<text class="l w" x="74.6" y="66" style="animation-delay:0.71s">o</text>
+<text class="l w" x="83.0" y="66" style="animation-delay:0.77s">n</text>
+<text class="l w" x="91.4" y="66" style="animation-delay:0.82s">s</text>
+<text class="l w" x="99.9" y="66" style="animation-delay:0.88s">a</text>
+<text class="l w" x="108.3" y="66" style="animation-delay:0.93s">i</text>
+<text class="l w" x="125.2" y="66" style="animation-delay:1.04s">-</text>
+<text class="l w" x="133.6" y="66" style="animation-delay:1.10s">l</text>
+<text class="l w" x="150.4" y="66" style="animation-delay:1.21s">-</text>
+<text class="l w" x="158.9" y="66" style="animation-delay:1.26s">m</text>
+<text class="l w" x="175.7" y="66" style="animation-delay:1.37s">&quot;</text>
+<text class="l w" x="184.2" y="66" style="animation-delay:1.42s">a</text>
+<text class="l w" x="192.6" y="66" style="animation-delay:1.48s">y</text>
+<text class="l w" x="201.0" y="66" style="animation-delay:1.53s">z</text>
+<text class="l w" x="209.5" y="66" style="animation-delay:1.59s">a</text>
+<text class="l w" x="217.9" y="66" style="animation-delay:1.64s">b</text>
+<text class="l w" x="226.3" y="66" style="animation-delay:1.70s">a</text>
+<text class="l w" x="234.8" y="66" style="animation-delay:1.75s">r</text>
+<text class="l w" x="243.2" y="66" style="animation-delay:1.81s">.</text>
+<text class="l w" x="251.6" y="66" style="animation-delay:1.86s">c</text>
+<text class="l w" x="260.0" y="66" style="animation-delay:1.92s">o</text>
+<text class="l w" x="268.5" y="66" style="animation-delay:1.97s">m</text>
+<text class="l w" x="276.9" y="66" style="animation-delay:2.03s">&quot;</text>
+<text class="l p" x="133.6" y="360" style="animation-delay:2.48s">:___________./~~~\.___________:</text>
+<text class="l p" x="133.6" y="376" style="animation-delay:2.48s"> \                           /</text>
+<text class="l p" x="133.6" y="392" style="animation-delay:2.48s">  \_________________________/</text>
+<text class="l p" x="133.6" y="408" style="animation-delay:2.48s">  (_)                     (_)</text>
+<g class="l" style="animation-delay:2.48s"><rect x="479.2" y="200" width="126.4" height="34" fill="none" stroke="#565f6b"/><text class="w" x="496.1" y="222">ayzabar.com</text></g>
+<text class="l wd" x="268.5" y="344" style="animation-delay:2.83s">/</text>
+<text class="l wd" x="276.9" y="344" style="animation-delay:2.88s">/</text>
+<text class="l wd" x="285.3" y="344" style="animation-delay:2.90s">~</text>
+<text class="l wd" x="293.8" y="328" style="animation-delay:2.97s">/</text>
+<text class="l wd" x="302.2" y="328" style="animation-delay:3.00s">~</text>
+<text class="l wd" x="285.3" y="312" style="animation-delay:3.16s">\</text>
+<text class="l wd" x="293.8" y="312" style="animation-delay:3.19s">_</text>
+<text class="l wd" x="285.3" y="328" style="animation-delay:3.26s">_</text>
+<text class="l wd" x="268.5" y="328" style="animation-delay:3.28s">\</text>
+<text class="l wd" x="276.9" y="328" style="animation-delay:3.30s">_</text>
+<text class="l wd" x="260.0" y="312" style="animation-delay:3.33s">\</text>
+<text class="l wd" x="268.5" y="312" style="animation-delay:3.35s">|</text>
+<text class="l wd" x="243.2" y="296" style="animation-delay:3.42s">\</text>
+<text class="l wd" x="251.6" y="296" style="animation-delay:3.44s">_</text>
+<text class="l wd" x="243.2" y="280" style="animation-delay:3.49s">|</text>
+<text class="l wd" x="234.8" y="280" style="animation-delay:3.54s">_</text>
+<text class="l wd" x="217.9" y="280" style="animation-delay:3.56s">\</text>
+<text class="l wd" x="226.3" y="280" style="animation-delay:3.59s">_</text>
+<text class="l wd" x="217.9" y="264" style="animation-delay:3.63s">|</text>
+<text class="l wd" x="209.5" y="264" style="animation-delay:3.73s">_</text>
+<text class="l wd" x="192.6" y="264" style="animation-delay:3.75s">\</text>
+<text class="l wd" x="201.0" y="264" style="animation-delay:3.77s">_</text>
+<text class="l wd" x="192.6" y="248" style="animation-delay:3.80s">/</text>
+<text class="l f1" x="226.3" y="232" style="animation-delay:4.03s">&amp;</text>
+<text class="l f3" x="209.5" y="248" style="animation-delay:4.08s">&amp;</text>
+<text class="l f3" x="226.3" y="216" style="animation-delay:4.18s">&amp;</text>
+<text class="l f3" x="201.0" y="216" style="animation-delay:4.39s">&amp;</text>
+<text class="l f1" x="209.5" y="232" style="animation-delay:4.41s">&amp;</text>
+<text class="l f3" x="217.9" y="248" style="animation-delay:4.43s">&amp;</text>
+<text class="l f1" x="217.9" y="232" style="animation-delay:4.46s">&amp;</text>
+<text class="l f1" x="192.6" y="216" style="animation-delay:4.48s">&amp;</text>
+<text class="l f2" x="192.6" y="200" style="animation-delay:4.55s">&amp;</text>
+<text class="l f3" x="175.7" y="264" style="animation-delay:4.67s">&amp;</text>
+<text class="l f2" x="184.2" y="264" style="animation-delay:4.69s">&amp;</text>
+<text class="l f3" x="158.9" y="248" style="animation-delay:4.79s">&amp;</text>
+<text class="l f1" x="167.3" y="248" style="animation-delay:4.81s">&amp;</text>
+<text class="l f3" x="167.3" y="264" style="animation-delay:4.83s">&amp;</text>
+<text class="l f1" x="158.9" y="280" style="animation-delay:4.86s">&amp;</text>
+<text class="l f3" x="175.7" y="248" style="animation-delay:4.88s">&amp;</text>
+<text class="l f2" x="175.7" y="232" style="animation-delay:5.00s">&amp;</text>
+<text class="l f1" x="175.7" y="216" style="animation-delay:5.02s">&amp;</text>
+<text class="l f1" x="184.2" y="232" style="animation-delay:5.05s">&amp;</text>
+<text class="l f1" x="192.6" y="232" style="animation-delay:5.07s">&amp;</text>
+<text class="l f1" x="201.0" y="248" style="animation-delay:5.09s">&amp;</text>
+<text class="l f3" x="201.0" y="232" style="animation-delay:5.12s">&amp;</text>
+<text class="l f3" x="209.5" y="216" style="animation-delay:5.16s">&amp;</text>
+<text class="l f2" x="201.0" y="200" style="animation-delay:5.19s">&amp;</text>
+<text class="l f3" x="217.9" y="216" style="animation-delay:5.21s">&amp;</text>
+<text class="l f2" x="158.9" y="232" style="animation-delay:5.26s">&amp;</text>
+<text class="l f1" x="167.3" y="232" style="animation-delay:5.28s">&amp;</text>
+<text class="l f1" x="167.3" y="216" style="animation-delay:5.31s">&amp;</text>
+<text class="l f1" x="175.7" y="200" style="animation-delay:5.33s">&amp;</text>
+<text class="l f3" x="150.4" y="232" style="animation-delay:5.35s">&amp;</text>
+<text class="l f3" x="150.4" y="248" style="animation-delay:5.42s">&amp;</text>
+<text class="l f1" x="142.0" y="248" style="animation-delay:5.45s">&amp;</text>
+<text class="l f1" x="133.6" y="248" style="animation-delay:5.49s">&amp;</text>
+<text class="l f3" x="142.0" y="232" style="animation-delay:5.52s">&amp;</text>
+<text class="l wd" x="302.2" y="296" style="animation-delay:5.59s">\</text>
+<text class="l wd" x="285.3" y="296" style="animation-delay:5.61s">/</text>
+<text class="l wd" x="293.8" y="296" style="animation-delay:5.64s">~</text>
+<text class="l wd" x="285.3" y="280" style="animation-delay:5.68s">|</text>
+<text class="l wd" x="276.9" y="280" style="animation-delay:5.73s">~</text>
+<text class="l wd" x="276.9" y="264" style="animation-delay:5.75s">|</text>
+<text class="l wd" x="285.3" y="264" style="animation-delay:5.80s">/</text>
+<text class="l wd" x="293.8" y="248" style="animation-delay:5.94s">/</text>
+<text class="l wd" x="302.2" y="248" style="animation-delay:5.97s">~</text>
+<text class="l f1" x="251.6" y="264" style="animation-delay:6.06s">&amp;</text>
+<text class="l f3" x="260.0" y="280" style="animation-delay:6.08s">&amp;</text>
+<text class="l f1" x="251.6" y="280" style="animation-delay:6.13s">&amp;</text>
+<text class="l f1" x="260.0" y="296" style="animation-delay:6.18s">&amp;</text>
+<text class="l f2" x="268.5" y="296" style="animation-delay:6.22s">&amp;</text>
+<text class="l f1" x="293.8" y="264" style="animation-delay:6.30s">&amp;</text>
+<text class="l f2" x="293.8" y="280" style="animation-delay:6.32s">&amp;</text>
+<text class="l f1" x="260.0" y="264" style="animation-delay:6.51s">&amp;</text>
+<text class="l f1" x="268.5" y="280" style="animation-delay:6.53s">&amp;</text>
+<text class="l f1" x="260.0" y="248" style="animation-delay:6.55s">&amp;</text>
+<text class="l f1" x="251.6" y="248" style="animation-delay:6.60s">&amp;</text>
+<text class="l f2" x="243.2" y="264" style="animation-delay:6.63s">&amp;</text>
+<text class="l f2" x="276.9" y="248" style="animation-delay:6.70s">&amp;</text>
+<text class="l f3" x="268.5" y="248" style="animation-delay:6.72s">&amp;</text>
+<text class="l f1" x="310.6" y="216" style="animation-delay:6.81s">&amp;</text>
+<text class="l f3" x="319.1" y="216" style="animation-delay:6.84s">&amp;</text>
+<text class="l f1" x="319.1" y="248" style="animation-delay:6.88s">&amp;</text>
+<text class="l f1" x="327.5" y="232" style="animation-delay:6.91s">&amp;</text>
+<text class="l f2" x="352.8" y="200" style="animation-delay:7.03s">&amp;</text>
+<text class="l f1" x="344.3" y="200" style="animation-delay:7.05s">&amp;</text>
+<text class="l f1" x="344.3" y="216" style="animation-delay:7.07s">&amp;</text>
+<text class="l f1" x="310.6" y="232" style="animation-delay:7.43s">&amp;</text>
+<text class="l f2" x="302.2" y="216" style="animation-delay:7.57s">&amp;</text>
+<text class="l f2" x="302.2" y="232" style="animation-delay:7.59s">&amp;</text>
+<text class="l f1" x="293.8" y="216" style="animation-delay:7.73s">&amp;</text>
+<text class="l wd" x="285.3" y="232" style="animation-delay:7.76s">\</text>
+<text class="l wd" x="293.8" y="232" style="animation-delay:7.78s">|</text>
+<text class="l f1" x="293.8" y="200" style="animation-delay:8.23s">&amp;</text>
+<text class="l f1" x="285.3" y="200" style="animation-delay:8.25s">&amp;</text>
+<text class="l f1" x="276.9" y="216" style="animation-delay:8.30s">&amp;</text>
+<text class="l f1" x="285.3" y="216" style="animation-delay:8.32s">&amp;</text>
+<text class="l f2" x="302.2" y="184" style="animation-delay:8.35s">&amp;</text>
+<text class="l f2" x="310.6" y="184" style="animation-delay:8.37s">&amp;</text>
+<text class="l f1" x="310.6" y="168" style="animation-delay:8.46s">&amp;</text>
+<text class="l f1" x="251.6" y="184" style="animation-delay:8.77s">&amp;</text>
+<text class="l f1" x="243.2" y="168" style="animation-delay:8.84s">&amp;</text>
+<text class="l f1" x="234.8" y="184" style="animation-delay:8.86s">&amp;</text>
+<text class="l f2" x="319.1" y="184" style="animation-delay:8.93s">&amp;</text>
+<text class="l f1" x="335.9" y="200" style="animation-delay:8.98s">&amp;</text>
+<text class="l f3" x="327.5" y="200" style="animation-delay:9.00s">&amp;</text>
+<text class="l f1" x="327.5" y="184" style="animation-delay:9.05s">&amp;</text>
+<text class="l f1" x="319.1" y="152" style="animation-delay:9.10s">&amp;</text>
+<text class="l f3" x="327.5" y="136" style="animation-delay:9.12s">&amp;</text>
+<text class="l f2" x="361.2" y="184" style="animation-delay:9.19s">&amp;</text>
+<text class="l f3" x="352.8" y="168" style="animation-delay:9.22s">&amp;</text>
+<text class="l wd" x="344.3" y="184" style="animation-delay:9.24s">_</text>
+<text class="l wd" x="352.8" y="184" style="animation-delay:9.26s">/</text>
+<text class="l f2" x="335.9" y="184" style="animation-delay:9.29s">&amp;</text>
+<text class="l f2" x="369.6" y="184" style="animation-delay:9.38s">&amp;</text>
+<text class="l f1" x="378.1" y="184" style="animation-delay:9.41s">&amp;</text>
+<text class="l f1" x="386.5" y="184" style="animation-delay:9.43s">&amp;</text>
+<text class="l f3" x="378.1" y="200" style="animation-delay:9.45s">&amp;</text>
+<text class="l f3" x="361.2" y="168" style="animation-delay:9.52s">&amp;</text>
+<text class="l f3" x="335.9" y="152" style="animation-delay:9.66s">&amp;</text>
+<text class="l f1" x="344.3" y="168" style="animation-delay:9.69s">&amp;</text>
+<text class="l f3" x="335.9" y="168" style="animation-delay:9.71s">&amp;</text>
+<text class="l f1" x="327.5" y="168" style="animation-delay:9.76s">&amp;</text>
+<text class="l f2" x="335.9" y="136" style="animation-delay:9.81s">&amp;</text>
+<text class="l f2" x="327.5" y="152" style="animation-delay:9.83s">&amp;</text>
+<text class="l f2" x="344.3" y="152" style="animation-delay:9.85s">&amp;</text>
+<text class="l f2" x="276.9" y="168" style="animation-delay:10.16s">&amp;</text>
+<text class="l f3" x="268.5" y="168" style="animation-delay:10.23s">&amp;</text>
+<text class="l f1" x="268.5" y="120" style="animation-delay:10.30s">&amp;</text>
+<text class="l f2" x="260.0" y="136" style="animation-delay:10.39s">&amp;</text>
+<text class="l f2" x="285.3" y="184" style="animation-delay:10.68s">&amp;</text>
+<text class="l f1" x="302.2" y="136" style="animation-delay:10.87s">&amp;</text>
+<text class="l f1" x="302.2" y="120" style="animation-delay:10.89s">&amp;</text>
+<text class="l f3" x="293.8" y="120" style="animation-delay:10.94s">&amp;</text>
+<text class="l f2" x="276.9" y="136" style="animation-delay:11.01s">&amp;</text>
+<text class="l f3" x="268.5" y="136" style="animation-delay:11.03s">&amp;</text>
+<text class="l f3" x="293.8" y="168" style="animation-delay:11.27s">&amp;</text>
+<text class="l f2" x="319.1" y="168" style="animation-delay:11.34s">&amp;</text>
+<text class="l f1" x="285.3" y="152" style="animation-delay:11.38s">&amp;</text>
+<text class="l f1" x="276.9" y="152" style="animation-delay:11.41s">&amp;</text>
+<text class="l f3" x="268.5" y="152" style="animation-delay:11.43s">&amp;</text>
+<text class="l f1" x="260.0" y="168" style="animation-delay:11.46s">&amp;</text>
+<text class="l f2" x="310.6" y="152" style="animation-delay:11.50s">&amp;</text>
+<text class="l f2" x="302.2" y="168" style="animation-delay:11.53s">&amp;</text>
+<text class="l f3" x="302.2" y="200" style="animation-delay:11.57s">&amp;</text>
+<text class="l f3" x="285.3" y="168" style="animation-delay:11.64s">&amp;</text>
+<text class="l f2" x="293.8" y="184" style="animation-delay:11.67s">&amp;</text>
+<text class="l f1" x="302.2" y="152" style="animation-delay:11.74s">&amp;</text>
+<text class="l f3" x="293.8" y="152" style="animation-delay:11.76s">&amp;</text>
+<text class="fall f1" x="192.6" y="216" style="--d:140px;--s:26px;animation-delay:12.8s">&amp;</text>
+<text class="fall f2" x="226.3" y="232" style="--d:124px;--s:21px;animation-delay:16.1s">&amp;</text>
+<text class="fall f3" x="201.0" y="232" style="--d:124px;--s:23px;animation-delay:19.4s">&amp;</text>
+<text class="fall f1" x="217.9" y="248" style="--d:108px;--s:-18px;animation-delay:22.7s">&amp;</text>
+</svg>
